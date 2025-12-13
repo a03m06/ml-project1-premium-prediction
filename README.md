@@ -30,7 +30,7 @@ prediction_helper.py
 requirements.txt  
 README.md  
 # Installation Guide
-git clone <your_repo_link>
+git clone <https://github.com/a03m06/ml-project1-premium-prediction>
 cd ml-project1-premium-prediction
 pip install -r requirements.txt
 streamlit run project.py
