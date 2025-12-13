@@ -1,11 +1,11 @@
 import pandas as pd
 from joblib import load
 
-model_rest  = load("app/ML/model_rest.joblib")
-model_young = load("app/ML/model_young.joblib")
+model_rest  = load("ML/model_rest.joblib")
+model_young = load("ML/model_young.joblib")
+scaler_rest  = load("ML/scaler_rest.joblib")
+scaler_young = load("ML/scaler_young.joblib")
 
-scaler_rest  = load("app/ML/scaler_rest.joblib")
-scaler_young = load("app/ML/scaler_young.joblib")
 
 
 def calculate_normalized_risk(medical_history):
