@@ -1,5 +1,5 @@
 # ml-project1-premium-prediction
-A machine learning project from CodeBasics ML Course that predicts health insurance premium based on user details using Streamlit.
+A machine learning project that predicts health insurance premium based on user details using Streamlit.
 # Project Overview
 This project builds a machine learning model to estimate health insurance premiums using features such as:
 Age
